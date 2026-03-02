@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADRISH 💗</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #ffb6c1, #ff69b4, #ff99cc, #cc3399);
+    background-size: 400% 400%;
+    animation: galaxy 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    overflow: hidden;
+}
+@keyframes galaxy {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+.container {
+    text-align: center;
+}
+.heart {
+    font-size: 130px;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+.message-box {
+    display: none;
+    width: 90%;
+    max-width: 950px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 50px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 50px rgba(255, 0, 150, 0.5);
+    text-align: left;
+    line-height: 1.8;
+    animation: fadeIn 1.2s ease-in-out;
+}
+@keyframes fadeIn {
+    from {opacity:0; transform:scale(0.9);}
+    to {opacity:1; transform:scale(1);}
+}
+h2 { text-align: center; color: #ffe6f0; margin-bottom: 30px; }
+</style>
+</head>
+<body>
+
+<div class="container" id="start">
+    <div class="heart" onclick="openMessage()">💗</div>
+    <p>ADRISHHH MY BABEE CUTE POTATOOO 💞💞💞</p>
+</div>
+
+<div class="message-box" id="message">
+<h2>Hey ADRISH 💗</h2>
+
+<!-- الرسالة الأولى -->
+<p>
+I never imagined someone could become so important to me without a single dramatic moment I never expected that conversations that start with nothing or laughter shared over something small would become the things I look forward to most every morning I wake up thinking about how I can make you smile or how I will feel when I hear from you I notice that everything I do somehow connects back to thoughts of you and it makes the world feel lighter and softer and more worth living I realize that I plan my day around sending you a message or sharing a joke and I imagine you reading it and that little thought gives me warmth I cannot describe every simple interaction feels more meaningful because you are there and it is not about perfection it is about feeling that I belong with you and even when the day is hard the smallest sign from you makes the struggles fade you are not just part of my life you are the part that makes the ordinary extraordinary and every time I think about what it means to care for someone as much as I care for you I feel this steady constant joy this calm excitement that never needs to be loud because it already fills everything inside me and it makes me want to protect what we have to always be honest to listen to you to be present to share all my thoughts with you without holding back and I want to grow together and I want to experience everything with you I want my bad days to be soothed by your words my good days to be celebrated with your laughter and I want to know that no matter what happens we are choosing each other day after day with no hesitation and that thought makes my heart feel safe and full in a way I cannot imagine ever feeling without you
+</p>
+
+<!-- الرسالة الثانية -->
+<p>
+I keep realizing how much I think about you even when I am not trying to and it surprises me because it is so natural it does not feel like an effort it does not feel like a responsibility it is like you became a part of my everyday thoughts almost like breathing and I catch myself imagining moments we have not yet had like sitting together doing nothing and still feeling full like sharing a secret or laughing at something silly I notice that when I want to talk to someone my first thought is you when I want to share excitement my first instinct is to tell you you are the person I want to hear about my day from and the person I want to tell about mine and it is not always perfect or poetic it is simple and real and that simplicity is what makes it so comforting you make the days feel warmer and the nights less lonely when I feel unsure about myself I find a clarity in your words and presence that quiets the noise in my head and it makes me trust in us and in the way I feel about us I realize that love does not have to be loud or dramatic to be true it does not have to be perfect to be meaningful it just has to be constant and caring and that is what I feel with you and I know that no matter what challenges come our way I want to face them with you I want to laugh through them cry if I must and still hold your hand because I cannot imagine doing it without you I cannot imagine a life where you are not beside me your presence is steady and gentle and strong and it is something I want to protect cherish and celebrate every single day because that is what you mean to me
+</p>
+
+</div>
+
+<script>
+function openMessage() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
